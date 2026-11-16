@@ -1,0 +1,194 @@
+
+@media only screen and (max-width: 1920px) {
+	.catalog-block {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.catalog-item__image {
+	    height: 240px;
+	} 
+}
+
+@media only screen and (max-width: 1600px) {
+	.catalog-block {
+		grid-template-columns: repeat(3, 1fr);
+	} 
+}
+
+@media only screen and (max-width: 1350px) {
+	.contacts {
+		width: 220px;
+	} 
+}
+
+@media only screen and (max-width: 1180px) {
+	header {
+		gap: 20px;
+		padding: 12px 16px;
+	}
+
+	main > section, .about-main-section {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+	footer {
+		padding: 12px 16px;
+		gap: 20px;
+	}
+	.contacts p {
+		font-size: 0.875rem;
+	}
+	.menu ul {
+		gap: 14px;
+	}
+	.contacts {
+		width: 160px;
+	}
+	.logo {
+	    width: 120px;
+	}
+	.menu a {
+		font-size: 1rem;
+	}
+	.catalog-block {
+		grid-template-columns: repeat(2, 1fr);
+	} 
+
+	.catalog-block-container {
+		flex-flow: column wrap;
+	}
+	.filter__form {
+		flex-flow: column wrap;
+	}
+
+	.catalog-block-container .filter {
+		width: 100%;
+		max-width: 480px;
+		align-self: flex-start;
+	}
+
+	.catalog-block-container .sort-panel {
+		width: 100%;
+		max-width: 480px;
+		align-self: flex-start;
+	}
+
+	.sort-panel select {
+		width: 100%;
+	}
+
+	.sort-panel__item {
+		display: flex;
+		flex-flow: column wrap;
+		gap: 4px;
+	}
+
+	.filter__form input[type="submit"] {
+		align-self: stretch;
+	}
+
+	header .header-profile-button {
+	    font-size: 0.85rem;
+	}
+}
+
+@media only screen and (max-width: 768px) {
+	.catalog-block {
+		display: flex;
+		flex-flow: column wrap;		
+	} 
+ 
+	.catalog-item__image {
+		height: auto;
+	}
+
+	.logo {
+		width: 120px;
+	}
+
+	header {
+		gap: 20px;
+		padding: 12px 16px;
+	}
+
+	main > section {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+
+	.menu {		
+		order: 3;
+		width: 100%;
+	}
+
+	.menu ul {
+		gap: 5px;
+		width: 100%;
+		justify-content: space-between;
+	}
+
+	.menu a {
+		font-size: 1rem;
+	}
+
+	.contacts {
+		width: 200px;
+    	order: 2;
+	}
+
+	footer {
+		padding: 12px 16px;
+		gap: 20px;
+	}
+
+	footer .contacts {
+		order:4;
+		width: 100%;
+		text-align: left;
+	}
+
+	footer .menu ul {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.footer-bottom {
+		order: 5;
+	}
+
+	h1 {
+		font-size: 1.5rem;
+	}
+
+	h2 {
+		font-size: 1.31rem;
+	}
+
+	.card-block {
+		flex-direction: column;
+	}
+
+	.checkout-section .card-block {
+	    padding-bottom: 16px;
+	    border-bottom: 1px solid #f3f3f3;
+	}
+
+	.customer-form-container {
+		max-width: 480px;
+		width: auto;
+	}
+
+}
+
+@media only screen and (max-width: 450px) {
+	header {
+		padding-left: 6px;
+		padding-right: 6px;
+	}
+	.menu {
+		padding: 0;
+	}
+	.menu a {
+        font-size: 0.94rem;
+    }
+}

@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+	<head>
+		<title>Сервис бронирования билетов "Еду в Магадан"</title>
+		<meta charset="utf-8">
+	
+		<meta name="viewport" content="width=device-width">
+	
+		<link href="favicon.ico" rel="shortcut icon" type="image/x-icon">		
+		
+		<link type="text/css" rel="stylesheet" href="css/style.css">
+		<link type="text/css" rel="stylesheet" href="css/adaptive.css">
+	</head>
+
+	<body>		
+		<div class="page-container">
+			<header>
+				<a class="logo" href="index.html">
+					<img src="images/logo.png" alt="лого">								
+				</a>	
+
+				<nav class="menu">
+					<ul>
+						<li><a href="index.html">Главная</a></li> 
+						<li><a href="catalog.html">Каталог рейсов</a></li> 
+						<li><a href="about.html">О компании</a></li>                              
+						<li><a href="contacts.html">Контакты</a></li>
+					</ul>
+				</nav>		
+				
+				<div class="contacts">		
+					<a href="profile.html" class="button header-profile-button">Личный кабинет</a>
+
+					<p>
+						<a href="tel:+74132628484">+7 (413) 262-84-84</a>							
+					</p>
+
+					<p>
+						<a href="mailto:kolima_rulit@mail.ru">kolima_rulit@mail.ru</a>							
+					</p>
+				</div>
+			</header>	
+ 
+			<main>
+				<section class="checkout-section">
+					<h1>Оформление заказа</h1>
+
+					<h2>Детали заказа:</h2>
+
+					<div class="card-block">
+						<div class="card-image">
+							<img src="images/car1.jpg" alt="изображение маршрутки">
+						</div>
+
+						<div class="card-info">
+							<p class="card-info__title">
+								<span class="card-info__head">Маршрут</span>
+								Якутск - Магадан
+							</p>
+
+							<p class="card-info__date">
+								<span class="card-info__head">Дата отправления</span>
+								15.02.2027
+							</p>
+
+							<p class="card-info__seats">
+								<span class="card-info__head">Количество свободных мест</span>
+								16
+							</p>
+
+							<p class="card-info__price">
+								<span class="card-info__head">Цена</span>
+								12 000 ₽
+							</p>							
+						</div>
+					</div>
+
+					<form method="get" class="default-form checkout-form">
+
+						<h2>Выберите места:</h2>
+
+						<div class="seat-picker">						
+								<div class="seat-picker__content">
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c1" name="seat[]" value="1">
+										<label for="c1" class="seat-picker__number">1</label>									
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c2" name="seat[]" value="2">
+										<label for="c2" class="seat-picker__number">2</label>								
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c3" name="seat[]" value="3">
+										<label for="c3" class="seat-picker__number">3</label>									
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c4" name="seat[]" value="4">
+										<label for="c4" class="seat-picker__number">4</label>								
+									</div>
+									<div class="seat-picker__item">
+										<input disabled type="checkbox" id="c5" name="seat[]" value="5">
+										<label for="c5" class="seat-picker__number">5</label>									
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c6" name="seat[]" value="6">
+										<label for="c6" class="seat-picker__number">6</label>									
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c7" name="seat[]" value="7">
+										<label for="c7" class="seat-picker__number">7</label>								
+									</div>
+									<div class="seat-picker__item">
+										<input disabled type="checkbox" id="c8" name="seat[]" value="8">
+										<label for="c8" class="seat-picker__number">8</label>								
+									</div>
+									<div class="seat-picker__item">
+										<input disabled type="checkbox" id="c9" name="seat[]" value="9">
+										<label for="c9" class="seat-picker__number">9</label>									
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c10" name="seat[]" value="10">
+										<label for="c10" class="seat-picker__number">10</label>									
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c11" name="seat[]" value="11">
+										<label for="c11" class="seat-picker__number">11</label>								
+									</div>
+									<div class="seat-picker__item">
+										<input type="checkbox" id="c12" name="seat[]" value="12">
+										<label for="c12" class="seat-picker__number">12</label>						
+									</div>
+								</div>						
+						</div>
+
+						<h3>Итог</h3>
+
+						<p>
+							Выбрано мест:
+						</p>
+
+						<p>
+							<b>Итоговая стоимость:</b>
+						</p>
+
+						<h2>Введите ваши данные:</h2>
+
+						<div class="customer-form-container">							
+								<div class="form__item">
+									<label for="fio">ФИО</label>
+									<input type="text" name="fio" id="fio" placeholder="Введите ФИО">
+									<span class="error">Поле содержит ошибку</span>
+								</div>
+
+								<div class="form__item">
+									<label for="email">Электронная почта</label>
+									<input type="text" name="email" id="email" placeholder="Введите Ваш email">
+									<span class="error">Поле содержит ошибку</span>
+								</div>
+
+								<input type="submit" name="checkout-form__submit" class="button" value="Оформить заказ">						
+						</div>
+
+					</form>
+
+					<div class="success-block hidden">
+						<p>
+							Спасибо за заказ. Мы вышлем детали заказа на указанный email.
+						</p>
+					</div>
+				</section>
+			</main>
+			
+			 
+			<footer>
+				<div class="logo">
+					<a href="index.html">
+						<img src="images/logo.png" alt="лого">
+					</a>
+				</div>
+
+				<nav class="menu">
+					<ul>
+						<li><a href="index.html">Главная</a></li> 
+						<li><a href="catalog.html">Каталог рейсов</a></li> 
+						<li><a href="about.html">О компании</a></li>                              
+						<li><a href="contacts.html">Контакты</a></li>
+					</ul>
+				</nav>
+
+				<div class="contacts">		
+					<p class="contacts_p schedule">
+						<span>Режим работы компании:</span>
+						<span>Пн-Вт: 12:00 – 17:00</span>
+						<span>Ср-Вс: выходной</span>
+					</p>
+
+					<p>
+						<span>г. Магадан,</span>
+						<span>ул. Колымская, д. 14</span>							
+					</p>
+
+					<p>
+						<a href="tel:+74132628484">+7 (413) 262-84-84</a>							
+					</p>
+
+					<p>
+						<a href="mailto:kolima_rulit@mail.ru">kolima_rulit@mail.ru</a>							
+					</p>
+				</div>
+
+				<div class="footer-bottom">
+					<p>© ООО "Еду в Магадан". Все права защищены.</p>
+				</div>
+			</footer>
+			 
+		</div>
+	</body>
+</html>

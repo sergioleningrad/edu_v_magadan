@@ -1,0 +1,573 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+img {
+  max-width: 100%;
+  display: block;
+  border:0;
+}
+p {-webkit-text-size-adjust: none !important;padding:0;margin:0;}
+ul, ol {
+    margin-left: 20px;
+}
+
+blockquote {
+    padding: 8px 0px 8px 24px;
+    border-left: 2px solid blue;
+}
+
+a {
+    text-decoration: none;
+    color: #229;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+:root {
+    --text-color: #232323;
+    --link-color: darkblue;
+    --disabled-color: #ddd;
+
+    --dark-border: #000;
+
+    --light-bg: #f3f3f3;
+    --dark-bg: #000;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    min-width: 380px;
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+.page-container {
+    display: flex;
+    flex-flow: column wrap;
+    min-height: 100vh;    
+}
+
+header {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 16px 40px;
+    background-color: var(--light-bg);    
+}
+
+.logo {
+    width: 180px;
+}
+
+.logo:hover {
+    opacity: 1;
+}
+
+.menu {
+    padding: 20px 0;  
+}
+
+.menu ul {
+    list-style: none; 
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;   
+    gap: 32px;
+    margin: 0;
+}
+
+.menu a {
+    display: block;
+    text-decoration: none;
+    color: var(--link-color);
+    font-size: 1.4rem;
+}
+
+.menu .active a {
+    border-bottom: 1px solid var(--link-color);
+}
+
+.menu a:hover {
+    color: black;
+}
+
+.contacts {
+    width: 320px;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 8px;
+    text-align: right;
+}
+
+header .header-profile-button {
+    align-self: flex-end;
+}
+
+.contacts a {
+    text-decoration: none;
+    color: #229;
+}
+
+.contacts a:hover {
+    opacity: 0.7;
+}
+
+.contacts p span {
+    display: block;
+}
+
+main {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 40px;
+    flex: 1;
+}
+
+main > section {
+    padding: 0 40px;
+}
+
+main > section:nth-child(even) {
+    background-color: var(--light-bg);
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+main > section:first-child {
+    padding-top: 40px;
+}
+
+main > section:last-child {
+    padding-bottom: 40px;
+}
+
+.about-section {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-main-section {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    background: url(../images/main-banner.jpg) no-repeat center center;
+    background-size: cover;
+    color: #fff;
+    min-height: 700px;
+    padding: 20px 40px;
+    margin-bottom: -40px;
+}
+
+.about-main-section:before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.2);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}   
+
+.about-main-section * {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9);
+    position: relative;
+    z-index: 2;
+}
+
+.about-section ul {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 8px;
+}
+
+.main-catalog-section {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+}
+
+.catalog-block {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.catalog-item {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 8px;
+    padding: 8px;
+    border: 1px solid var(--dark-border);
+    border-radius: 20px;
+}
+
+.catalog-item__image {
+    height: 310px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.catalog-item__price {
+    font-weight: bold;
+}
+
+.button {
+    min-width: 120px;
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 1px solid var(--text-color);
+    border-radius: 16px;
+    text-align: center;
+    background-color: transparent;
+    font-size: 1.125rem;
+    color: var(--text-color);
+    align-self: flex-start;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: var(--text-color);
+    color: #fff;
+}
+
+footer {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 16px 40px;
+    background-color: var(--dark-bg);
+    color: #fff;
+}
+
+footer .menu a, footer .contacts a {
+    color: #fff;
+}
+
+footer .menu a:hover, footer .contacts a:hover {
+    color: #ddd;
+}
+
+footer .logo img {
+    filter: invert(100%);
+}
+
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+}
+
+
+/* страница каталога */
+
+.catalog-section {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+}
+
+.catalog-block-container {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.catalog-block-container .catalog-block {
+    width: 100%;
+}
+
+.default-form {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+}
+
+.filter__form {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 16px;
+}
+
+.filter__item, .form__item {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 4px;
+}
+
+.filter__form input[type="submit"] {
+    align-self: flex-end;
+}
+
+form label {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+}
+
+form input {
+    display: inline-block;
+    height: 40px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--dark-border);
+}
+
+form textarea {
+    display: inline-block;
+    height: 120px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid var(--dark-border);
+    resize: vertical;
+}
+
+form input[type="submit"] {
+    padding: 8px 16px;
+    background-color: transparent;
+    font-size: 1.125rem;
+}
+
+select {
+    display: inline-block;
+    height: 40px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--dark-border);
+}
+
+form .error {
+    display: block;
+    color: red;
+    padding-top: 4px;
+    display: none;
+}
+
+input[invalid] .error {
+    display: block;
+}
+
+/* страница карточки */
+
+.card-section  {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+}
+
+.card-block {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+
+.card-image {
+    width: 400px;
+    max-width: 100%;
+}
+
+.card-image img {
+    width: 100%;
+}
+
+.card-info {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+    flex: 1;
+}
+
+.card-info__title {
+    font-size: 1.31rem;
+    font-weight: bold;
+}
+
+.card-info__price {
+    font-size: 1.125rem;
+    font-weight: bold;
+}
+
+.card-info__head {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: normal;
+    padding-bottom: 4px;
+}
+
+.card-info__link {
+    align-self: flex-start;
+}
+
+.about-section {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+}
+
+.about-section article {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+}
+
+/* страница Оформление заказа */
+
+.checkout-section {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+}
+
+.checkout-form {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+}
+
+.seat-picker__content {
+    width: 320px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    padding: 20px 50px 20px 20px;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    position: relative;
+}
+
+.seat-picker__content:after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    width:32px;
+    height: 32px;
+    background: url(../images/car-steering-wheel.svg) no-repeat center center;
+    background-size: cover;
+    transform: rotate(90deg);
+}
+
+.seat-picker__item {
+    position: relative;
+}
+
+.seat-picker__item input[type="checkbox"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: block;
+    width: 32px;
+    height: 32px;
+    opacity: 0;
+}
+
+.seat-picker__number {
+    display: block;
+    position: relative;
+    z-index: 2;
+    width: 32px;
+    height: 32px;
+    border: 1px solid green;
+    border-radius: 6px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 1.125rem;
+}
+
+.seat-picker__number:hover {
+    cursor: pointer;
+}
+
+.seat-picker__item input[type="checkbox"][disabled] + .seat-picker__number:hover {
+    cursor: not-allowed;
+}
+
+.seat-picker__item input[type="checkbox"]:checked + .seat-picker__number {
+    background-color: green;
+    color: #fff;
+}
+
+.seat-picker__item input[type="checkbox"][disabled] + .seat-picker__number {
+    border-color: var(--disabled-color);
+    background-color: var(--disabled-color);
+    color: #f3f3f3;
+}
+
+.customer-form-container {
+    width: 480px;
+    max-width: 100%;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 16px;
+}
+
+.success-block p {
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.success-block.hidden {
+    display: none;
+}
+
+.map {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    width: 480px;
+    height: 320px;
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+}
+
+.show-all-button {
+    align-self: center;
+}
+
+.section-404 {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+
+.section-404__info {    
+    font-size: 3rem;
+}
+
+.feedback-form {
+    max-width: 480px;
+    width: 100%;
+}
+
+/* Страница профиля пользователя */
+
+.profile-section {
+    display: flex;
+    flex-flow: column wrap;    
+    gap: 16px;
+}

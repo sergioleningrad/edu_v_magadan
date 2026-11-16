@@ -1,0 +1,402 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+	<head>
+		<title>Сервис бронирования билетов "Еду в Магадан"</title>
+		<meta charset="utf-8">
+	
+		<meta name="viewport" content="width=device-width">
+	
+		<link href="favicon.ico" rel="shortcut icon" type="image/x-icon">		
+		
+		<link type="text/css" rel="stylesheet" href="css/style.css">
+		<link type="text/css" rel="stylesheet" href="css/adaptive.css">
+	</head>
+
+	<body>		
+		<div class="page-container">
+			<header>
+				<a class="logo" href="index.html">
+					<img src="images/logo.png" alt="лого">								
+				</a>	
+
+				<nav class="menu">
+					<ul>
+						<li><a href="index.html">Главная</a></li> 
+						<li class="active"><a href="catalog.html">Каталог рейсов</a></li> 
+						<li><a href="about.html">О компании</a></li>                              
+						<li><a href="contacts.html">Контакты</a></li>
+					</ul>
+				</nav>		
+				
+				<div class="contacts">		
+					<a href="profile.html" class="button header-profile-button">Личный кабинет</a>
+
+					<p>
+						<a href="tel:+74132628484">+7 (413) 262-84-84</a>							
+					</p>
+
+					<p>
+						<a href="mailto:kolima_rulit@mail.ru">kolima_rulit@mail.ru</a>							
+					</p>
+				</div>
+			</header>	
+ 
+			<main>
+				<section class="catalog-section">
+					<h1>Выберите рейс</h1>
+
+					<div class="catalog-block-container">
+						<div class="filter">
+							<form method="post" class="filter__form">
+								<div class="filter__item">
+									<label for="cityFrom">Откуда</label>
+									<select id="cityFrom" name="cityFrom">
+										<option value="Якутск">Якутск</option>
+										<option value="Тында">Тында</option>										
+								</select>
+								</div>
+
+								<div class="filter__item">
+									<label for="date">Дата выезда</label>
+									<input type="date" id="date" name="date">
+									<span class="error">Выбрана некорректная дата</span>
+								</div>
+
+								<div class="filter__item">
+									<label for="seatsNumber">Количество пассажиров</label>
+									<input type="number" name="seatsNumber" id="seatsNumber" min="1" max="12" placeholder="Выберите количество пассажиров">
+									<span class="error">Выбрано некорректное количество пассажиров</span>
+								</div>
+
+								<input type="submit" name="filterSubmit" class="button" value="Подобрать">
+							</form>
+						</div>
+
+						<div class="sort-panel">
+							<div class="sort-panel__item">
+								<label for="sortBy">Сортировать по:</label>
+								<select name="sortBy" id="sortBy">
+									<option value="date DESC">По убыванию даты</option>
+									<option value="date ASC">По возрастанию даты</option>
+									<option value="seats DESC">По кол-ву мест (больше)</option>
+									<option value="seats ASC">По кол-ву мест (меньше)</option>
+								</select>
+							</div>
+						</div>
+
+						<div class="catalog-block">
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									15.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 16
+								</p>
+
+								<p class="catalog-item__price">
+									12 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									16.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 11
+								</p>
+
+								<p class="catalog-item__price">
+									11 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car3.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Тында - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									15.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 3
+								</p>
+
+								<p class="catalog-item__price">
+									33 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									18.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 7
+								</p>
+
+								<p class="catalog-item__price">
+									11 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									17.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 3
+								</p>
+
+								<p class="catalog-item__price">
+									12 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Тында - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									20.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 7
+								</p>
+
+								<p class="catalog-item__price">
+									32 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									15.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 16
+								</p>
+
+								<p class="catalog-item__price">
+									12 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									16.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 11
+								</p>
+
+								<p class="catalog-item__price">
+									11 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									17.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 3
+								</p>
+
+								<p class="catalog-item__price">
+									12 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									18.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 7
+								</p>
+
+								<p class="catalog-item__price">
+									11 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									17.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 3
+								</p>
+
+								<p class="catalog-item__price">
+									12 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+
+							<div class="catalog-item">
+								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
+
+								<p class="catalog-item__title">
+									Якутск - Магадан
+								</p>
+
+								<p class="catalog-item__date">
+									18.02.2027
+								</p>
+
+								<p class="catalog-item__seats">
+									Кол-во свободных мест - 7
+								</p>
+
+								<p class="catalog-item__price">
+									11 000 ₽
+								</p>
+
+								<a href="card.html" class="button catalog-item__link">Подробнее</a>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			
+			 
+			<footer>
+				<div class="logo">
+					<a href="index.html">
+						<img src="images/logo.png" alt="лого">
+					</a>
+				</div>
+
+				<nav class="menu">
+					<ul>
+						<li><a href="index.html">Главная</a></li> 
+						<li><a href="catalog.html">Каталог рейсов</a></li> 
+						<li><a href="about.html">О компании</a></li>                              
+						<li><a href="contacts.html">Контакты</a></li>
+					</ul>
+				</nav>
+
+				<div class="contacts">		
+					<p class="contacts_p schedule">
+						<span>Режим работы компании:</span>
+						<span>Пн-Вт: 12:00 – 17:00</span>
+						<span>Ср-Вс: выходной</span>
+					</p>
+
+					<p>
+						<span>г. Магадан,</span>
+						<span>ул. Колымская, д. 14</span>							
+					</p>
+
+					<p>
+						<a href="tel:+74132628484">+7 (413) 262-84-84</a>							
+					</p>
+
+					<p>
+						<a href="mailto:kolima_rulit@mail.ru">kolima_rulit@mail.ru</a>							
+					</p>
+				</div>
+
+				<div class="footer-bottom">
+					<p>© ООО "Еду в Магадан". Все права защищены.</p>
+				</div>
+			</footer>
+			 
+		</div>
+	</body>
+</html>
