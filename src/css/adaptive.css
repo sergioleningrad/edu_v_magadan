@@ -191,4 +191,7 @@
 	.menu a {
         font-size: 0.94rem;
     }
+	.user-orders table th, .user-orders table td {
+		font-size: 0.7rem;
+	}
 }
