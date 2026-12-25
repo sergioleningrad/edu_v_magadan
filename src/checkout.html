@@ -9,6 +9,8 @@
 	
 		<link href="favicon.ico" rel="shortcut icon" type="image/x-icon">		
 		
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"/>
+
 		<link type="text/css" rel="stylesheet" href="css/style.css">
 		<link type="text/css" rel="stylesheet" href="css/adaptive.css">
 	</head>
@@ -50,7 +52,7 @@
 
 					<div class="card-block">
 						<div class="card-image">
-							<img src="images/car1.jpg" alt="изображение маршрутки">
+							<img src="images/car1.jpg" data-fancybox alt="изображение маршрутки">
 						</div>
 
 						<div class="card-info">
@@ -71,12 +73,12 @@
 
 							<p class="card-info__price">
 								<span class="card-info__head">Цена</span>
-								12 000 ₽
+								<span class="card-info__price-value">12 000</span> ₽
 							</p>							
 						</div>
 					</div>
 
-					<form method="get" class="default-form checkout-form">
+					<form method="get" class="default-form checkout-form" id="checkout-form">
 
 						<h2>Выберите места:</h2>
 
@@ -136,11 +138,18 @@
 						<h3>Итог</h3>
 
 						<p>
-							Выбрано мест:
+							Выбранные места:
+							<span class="pickedSeats">-</span>
+						</p>
+
+						<p>
+							Количество мест выбрано:
+							<span class="pickedSeatsNumber">0</span>
 						</p>
 
 						<p>
 							<b>Итоговая стоимость:</b>
+							<span class="pickedSeatsPrice">0 ₽</span>
 						</p>
 
 						<h2>Введите ваши данные:</h2>
@@ -215,5 +224,9 @@
 			</footer>
 			 
 		</div>
+		
+		<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+		<script src="js/scripts.js"></script>
+
 	</body>
 </html>

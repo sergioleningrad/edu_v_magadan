@@ -9,6 +9,8 @@
 	
 		<link href="favicon.ico" rel="shortcut icon" type="image/x-icon">		
 		
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"/>
+
 		<link type="text/css" rel="stylesheet" href="css/style.css">
 		<link type="text/css" rel="stylesheet" href="css/adaptive.css">
 	</head>
@@ -48,10 +50,10 @@
 
 					<div class="catalog-block-container">
 						<div class="filter">
-							<form method="post" class="filter__form">
+							<form class="filter__form">
 								<div class="filter__item">
 									<label for="cityFrom">Откуда</label>
-									<select id="cityFrom" name="cityFrom">
+									<select id="cityFrom" name="title">
 										<option value="Якутск">Якутск</option>
 										<option value="Тында">Тында</option>										
 								</select>
@@ -60,16 +62,15 @@
 								<div class="filter__item">
 									<label for="date">Дата выезда</label>
 									<input type="date" id="date" name="date">
-									<span class="error">Выбрана некорректная дата</span>
 								</div>
 
 								<div class="filter__item">
-									<label for="seatsNumber">Количество пассажиров</label>
-									<input type="number" name="seatsNumber" id="seatsNumber" min="1" max="12" placeholder="Выберите количество пассажиров">
-									<span class="error">Выбрано некорректное количество пассажиров</span>
+									<label for="seats">Количество пассажиров</label>
+									<input type="number" name="seats" id="seats" min="1" max="12" placeholder="Выберите количество пассажиров">
 								</div>
 
 								<input type="submit" name="filterSubmit" class="button" value="Подобрать">
+								<input type="reset" name="filterReset" class="button" value="Сбросить">
 							</form>
 						</div>
 
@@ -77,6 +78,8 @@
 							<div class="sort-panel__item">
 								<label for="sortBy">Сортировать по:</label>
 								<select name="sortBy" id="sortBy">
+									<option value="price DESC">По убыванию цены</option>
+									<option value="price ASC">По возрастанию цены</option>
 									<option value="date DESC">По убыванию даты</option>
 									<option value="date ASC">По возрастанию даты</option>
 									<option value="seats DESC">По кол-ву мест (больше)</option>
@@ -86,269 +89,7 @@
 						</div>
 
 						<div class="catalog-block">
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									15.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 16
-								</p>
-
-								<p class="catalog-item__price">
-									12 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									16.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 11
-								</p>
-
-								<p class="catalog-item__price">
-									11 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car3.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Тында - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									15.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 3
-								</p>
-
-								<p class="catalog-item__price">
-									33 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									18.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 7
-								</p>
-
-								<p class="catalog-item__price">
-									11 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									17.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 3
-								</p>
-
-								<p class="catalog-item__price">
-									12 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Тында - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									20.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 7
-								</p>
-
-								<p class="catalog-item__price">
-									32 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									15.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 16
-								</p>
-
-								<p class="catalog-item__price">
-									12 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									16.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 11
-								</p>
-
-								<p class="catalog-item__price">
-									11 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									17.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 3
-								</p>
-
-								<p class="catalog-item__price">
-									12 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									18.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 7
-								</p>
-
-								<p class="catalog-item__price">
-									11 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									17.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 3
-								</p>
-
-								<p class="catalog-item__price">
-									12 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
-
-							<div class="catalog-item">
-								<img class="catalog-item__image" src="images/car1.jpg" alt="изображение маршрутки"> 
-
-								<p class="catalog-item__title">
-									Якутск - Магадан
-								</p>
-
-								<p class="catalog-item__date">
-									18.02.2027
-								</p>
-
-								<p class="catalog-item__seats">
-									Кол-во свободных мест - 7
-								</p>
-
-								<p class="catalog-item__price">
-									11 000 ₽
-								</p>
-
-								<a href="card.html" class="button catalog-item__link">Подробнее</a>
-							</div>
+							Загрузка рейсов...
 						</div>
 					</div>
 				</section>
@@ -398,5 +139,14 @@
 			</footer>
 			 
 		</div>
+		
+		<script defer src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+		<script src="js/api.js" defer></script>
+		<script src="js/catalog.js" defer></script>
+
+		
+		<script src="js/scripts.js"></script>
+
 	</body>
 </html>

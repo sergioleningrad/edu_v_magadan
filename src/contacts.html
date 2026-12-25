@@ -73,11 +73,13 @@
 
 						<h2>Мы на карте:</h2>
 
-						<div class="map">Не удалось загрузить карту</div>
+						<div class="map" id="map">
+							<span class="map-error">Не удалось загрузить карту</span>
+						</div>
 
 						<h2>Напишите нам:</h2>
 
-						<form method="post" class="default-form feedback-form">
+						<form method="post" class="default-form feedback-form" id="contactsForm">
 							<div class="form__item">
 								<label for="name">Имя</label>
 								<input type="text" name="name" id="name" placeholder="Введите имя">
@@ -146,5 +148,9 @@
 			</footer>
 			 
 		</div>
+		
+		<script src="https://api-maps.yandex.ru/2.1/?apikey=b6df1406-d2a0-43da-a13c-24225496b0cf&lang=ru_RU"></script>
+		<script src="js/scripts.js"></script>
+
 	</body>
 </html>

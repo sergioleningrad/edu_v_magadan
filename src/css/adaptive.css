@@ -17,8 +17,12 @@
 
 @media only screen and (max-width: 1350px) {
 	.contacts {
-		width: 220px;
+		width: 200px;
 	} 
+
+	.about-main-section {
+		min-height: 480px;
+	}
 }
 
 @media only screen and (max-width: 1180px) {
@@ -48,7 +52,7 @@
 	    width: 120px;
 	}
 	.menu a {
-		font-size: 1rem;
+		font-size: 0.9rem;
 	}
 	.catalog-block {
 		grid-template-columns: repeat(2, 1fr);
@@ -83,12 +87,17 @@
 		gap: 4px;
 	}
 
-	.filter__form input[type="submit"] {
+	.filter__form input[type="submit"], .filter__form input[type="reset"] {
 		align-self: stretch;
 	}
 
 	header .header-profile-button {
 	    font-size: 0.85rem;
+	}
+
+	.section-404__info {
+		font-size: 1.5rem;
+		text-align: center;
 	}
 }
 

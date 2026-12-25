@@ -318,7 +318,7 @@ footer .logo img {
     gap: 4px;
 }
 
-.filter__form input[type="submit"] {
+.filter__form input[type="submit"], .filter__form input[type="reset"] {
     align-self: flex-end;
 }
 
@@ -366,7 +366,7 @@ form .error {
     display: none;
 }
 
-input[invalid] .error {
+input[invalid] .error, .invalid > .error {
     display: block;
 }
 
@@ -546,6 +546,7 @@ input[invalid] .error {
     height: 320px;
     border: 1px solid var(--dark-border);
     border-radius: 8px;
+    overflow: hidden;
 }
 
 .show-all-button {
@@ -597,4 +598,17 @@ input[invalid] .error {
 .user-orders table td {
     border-bottom: 1px solid #000;
     padding: 8px 8px 8px 0;
+}
+
+.map-error {
+    display: none;
+    color: red;
+}
+
+.error > .map-error {
+    display: block;
+}
+
+[data-fancybox]:hover {
+    cursor: pointer;
 }
