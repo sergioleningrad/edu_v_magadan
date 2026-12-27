@@ -43,43 +43,140 @@
 			</header>	
  
 			<main>
-				<section class="profile-section">
+				<section class="auth-section" id="register-section">
+					 
+					 <h2>Регистрация</h2>
+
+					<form class="default-form" id="register-form">
+								<div class="form__item">
+									<label for="register-username">Имя пользователя:</label>
+									<input
+										type="text"
+										name="register-username"
+										id="register-username"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<div class="form__item">
+									<label for="register-fio">Фамилия Имя Отчество:</label>
+									<input
+										type="text"
+										name="register-fio"
+										id="register-fio"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<div class="form__item">
+									<label for="register-email">Email:</label>
+									<input
+										type="text"
+										name="register-email"
+										id="register-email"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<div class="form__item">
+									<label for="register-password">Пароль:</label>
+									<input
+										type="password"
+										name="register-password"
+										id="register-password"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<div class="form__item">
+									<label for="register-password2">Повторите пароль:</label>
+									<input
+										type="password"
+										name="register-password2"
+										id="register-password2"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<button class="button" type="submit">Зарегистрироваться</button>
+
+								<button type="button" class="register-switch-button">Войти</button>
+					</form>
+
+					<p id="register-message"></p>
+				
+				</section>
+
+				<section class="auth-section" id="login-section">
+					 
+					<h2>Вход в аккаунт</h2>
+
+					<form class="default-form" id="login-form">
+								<div class="form__item">
+									<label for="login-email">Email:</label>
+									<input type="text" name="login-email" id="login-email">
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<div class="form__item">
+									<label for="login-password">Пароль:</label>
+									<input type="password" name="login-password" id="login-password">
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<button class="button" type="submit">Войти</button>
+
+								<button type="button" class="register-switch-button">Регистрация</button>
+					</form>
+
+					<p id="login-message"></p>
+				
+				</section>
+
+				<section class="profile-section active" id="profile-section">
 					<h1>Личный кабинет</h1>
 
-					<h2>Добро пожаловать, Имя Пользователя</h2>
+					<h2>Добро пожаловать, <span id="profile-fio">Имя Пользователя</span></h2>
 
 					<h2>Личные данные:</h2>
 
 					<p>
 						ФИО:<br>
-						Имя Пользователя
+						<span id="profile-fio2">Имя Пользователя</span></h2>
+					</p>
+
+					<p>
+						Имя пользователя:<br>
+						<span id="profile-username">username</span>
 					</p>
 
 					<p>
 						Email:<br>
-						mail@mail.ru
+						<span id="profile-email">mail@mail.ru</span>
 					</p>
+					
+					<button id="logout-button" class="button" type="button">
+						Выйти из аккаунта
+					</button>
 
 					<h2>Мои заказы:</h2>
 
 					<div class="user-orders">
 						<table>
 							<tr>
+								<th>Заказ</th>
 								<th>Маршрут</th>
 								<th>Дата рейса</th>
 								<th>Места</th>
 								<th>Сумма заказа</th>
 							</tr>
 
-							<tr>
-								<td>Якутск - Магадан</td>
-								<td>18.02.2027</td>
-								<td>5, 7</td>
-								<td>22 000 ₽</td>
-							</tr>
+							
 						</table>						
 					</div>
+					
 				</section>
+
 			</main>
 			
 			 
@@ -127,5 +224,10 @@
 			</footer>
 			 
 		</div>
+
+		<script src="js/api.js" defer></script>
+		<script src="js/auth.js" defer></script>
+		<script src="js/profile.js" defer></script>
+
 	</body>
 </html>

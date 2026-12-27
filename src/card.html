@@ -50,28 +50,28 @@
 
 					<div class="card-block">
 						<div class="card-image">
-							<img src="images/car1.jpg" data-fancybox alt="изображение маршрутки">
+							<img class="card-image__picture" src="images/car1.jpg" data-fancybox alt="изображение маршрутки">
 						</div>
 
 						<div class="card-info">
 							<p class="card-info__title">
 								<span class="card-info__head">Маршрут</span>
-								Якутск - Магадан
+								<span class="card-info__value">Якутск - Магадан</span>
 							</p>
 
 							<p class="card-info__date">
 								<span class="card-info__head">Дата отправления</span>
-								15.02.2027
+								<span class="card-info__value">15.02.2027</span>
 							</p>
 
 							<p class="card-info__seats">
 								<span class="card-info__head">Количество свободных мест</span>
-								16
+								<span class="card-info__value">16</span>
 							</p>
 
 							<p class="card-info__price">
 								<span class="card-info__head">Цена</span>
-								12 000 ₽
+								<span class="card-info__value">12 000 ₽</span>
 							</p>
 
 							<a href="checkout.html" class="button card-info__link">Забронировать</a>
@@ -125,7 +125,11 @@
 			 
 		</div>		
 
-		<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+		<script defer src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+		<script src="js/api.js" defer></script>
+		<script src="js/card.js" defer></script>
+
 		<script src="js/scripts.js"></script>
 		
 	</body>

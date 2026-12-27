@@ -45,40 +45,41 @@
 			</header>	
  
 			<main>
-				<section class="checkout-section">
+				<section class="checkout-section" id="checkout-section">
 					<h1>Оформление заказа</h1>
 
 					<h2>Детали заказа:</h2>
 
 					<div class="card-block">
 						<div class="card-image">
-							<img src="images/car1.jpg" data-fancybox alt="изображение маршрутки">
+							<img class="card-image__picture" src="images/car1.jpg" data-fancybox alt="изображение маршрутки">
 						</div>
 
 						<div class="card-info">
 							<p class="card-info__title">
 								<span class="card-info__head">Маршрут</span>
-								Якутск - Магадан
+								<span class="card-info__value">Якутск - Магадан</span>
 							</p>
 
 							<p class="card-info__date">
 								<span class="card-info__head">Дата отправления</span>
-								15.02.2027
+								<span class="card-info__value">15.02.2027</span>
 							</p>
 
 							<p class="card-info__seats">
 								<span class="card-info__head">Количество свободных мест</span>
-								16
+								<span class="card-info__value">16</span>
 							</p>
 
 							<p class="card-info__price">
 								<span class="card-info__head">Цена</span>
-								<span class="card-info__price-value">12 000</span> ₽
-							</p>							
+								<span class="card-info__value card-info__price-value">12 000 ₽</span>
+							</p>
+
 						</div>
 					</div>
 
-					<form method="get" class="default-form checkout-form" id="checkout-form">
+					<div class="default-form">
 
 						<h2>Выберите места:</h2>
 
@@ -101,7 +102,7 @@
 										<label for="c4" class="seat-picker__number">4</label>								
 									</div>
 									<div class="seat-picker__item">
-										<input disabled type="checkbox" id="c5" name="seat[]" value="5">
+										<input type="checkbox" id="c5" name="seat[]" value="5">
 										<label for="c5" class="seat-picker__number">5</label>									
 									</div>
 									<div class="seat-picker__item">
@@ -113,11 +114,11 @@
 										<label for="c7" class="seat-picker__number">7</label>								
 									</div>
 									<div class="seat-picker__item">
-										<input disabled type="checkbox" id="c8" name="seat[]" value="8">
+										<input type="checkbox" id="c8" name="seat[]" value="8">
 										<label for="c8" class="seat-picker__number">8</label>								
 									</div>
 									<div class="seat-picker__item">
-										<input disabled type="checkbox" id="c9" name="seat[]" value="9">
+										<input type="checkbox" id="c9" name="seat[]" value="9">
 										<label for="c9" class="seat-picker__number">9</label>									
 									</div>
 									<div class="seat-picker__item">
@@ -152,31 +153,101 @@
 							<span class="pickedSeatsPrice">0 ₽</span>
 						</p>
 
-						<h2>Введите ваши данные:</h2>
+						<section class="auth-section active" id="register-section">
+					 
+							<h2>Регистрация</h2>
 
-						<div class="customer-form-container">							
+							<form class="default-form" id="register-form">
 								<div class="form__item">
-									<label for="fio">ФИО</label>
-									<input type="text" name="fio" id="fio" placeholder="Введите ФИО">
-									<span class="error">Поле содержит ошибку</span>
+									<label for="register-username">Имя пользователя:</label>
+									<input
+										type="text"
+										name="register-username"
+										id="register-username"
+									>
+									<span class="error">Ошибка заполнения поля</span>
 								</div>
 
 								<div class="form__item">
-									<label for="email">Электронная почта</label>
-									<input type="text" name="email" id="email" placeholder="Введите Ваш email">
-									<span class="error">Поле содержит ошибку</span>
+									<label for="register-fio">Фамилия Имя Отчество:</label>
+									<input
+										type="text"
+										name="register-fio"
+										id="register-fio"
+									>
+									<span class="error">Ошибка заполнения поля</span>
 								</div>
 
-								<input type="submit" name="checkout-form__submit" class="button" value="Оформить заказ">						
-						</div>
+								<div class="form__item">
+									<label for="register-email">Email:</label>
+									<input
+										type="text"
+										name="register-email"
+										id="register-email"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
 
-					</form>
+								<div class="form__item">
+									<label for="register-password">Пароль:</label>
+									<input
+										type="password"
+										name="register-password"
+										id="register-password"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
 
-					<div class="success-block hidden">
-						<p>
-							Спасибо за заказ. Мы вышлем детали заказа на указанный email.
-						</p>
+								<div class="form__item">
+									<label for="register-password2">Повторите пароль:</label>
+									<input
+										type="password"
+										name="register-password2"
+										id="register-password2"
+									>
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<button class="button" type="submit">Зарегистрироваться</button>
+
+								<button type="button" class="register-switch-button">Войти</button>
+							</form>
+
+							<p id="register-message"></p>
+						
+						</section>
+
+						<section class="auth-section active" id="login-section">
+							
+							<h2>Войдите в аккаунт</h2>
+
+							<form class="default-form" id="login-form">
+								<div class="form__item">
+									<label for="login-email">Email:</label>
+									<input type="text" name="login-email" id="login-email">
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<div class="form__item">
+									<label for="login-password">Пароль:</label>
+									<input type="password" name="login-password" id="login-password">
+									<span class="error">Ошибка заполнения поля</span>
+								</div>
+
+								<button class="button" type="submit">Войти</button>
+
+								<button type="button" class="register-switch-button">Регистрация</button>
+							</form>
+
+							<p id="login-message"></p>
+						
+						</section>
+
+						<button type="button" class="button checkout-form__submit" id="checkout-form__submit">Оформить заказ</button>
+
 					</div>
+
+					<div class="success-block" id="order-message"></div>
 				</section>
 			</main>
 			
@@ -225,7 +296,12 @@
 			 
 		</div>
 		
-		<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+		<script defer src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+		<script src="js/api.js" defer></script>
+		<script src="js/auth.js" defer></script>
+		<script src="js/checkout.js" defer></script>
+
 		<script src="js/scripts.js"></script>
 
 	</body>

@@ -94,12 +94,12 @@ async function getMyProfile() {
 
 
 // Оформление заказа
-async function createOrder(tripId, passengersCount) {
+async function createOrder(tripId, passengersSeats) {
     return apiRequest("/api/orders/", {
         method: "POST",
         body: JSON.stringify({
             trip_id: tripId,
-            passengers_count: passengersCount
+            passengers_seats: passengersSeats
         })
     });
 }
@@ -120,5 +120,5 @@ async function getOrder(orderId) {
 // Выход из аккаунта
 function logoutUser() {
     localStorage.removeItem("access_token");
-    window.location.href = "checkout.html";
+    window.location.href = "profile.html";
 }

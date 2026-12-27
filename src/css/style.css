@@ -251,6 +251,12 @@ main > section:last-child {
     color: #fff;
 }
 
+.button[disabled] {
+    background-color: var(--disabled-color);
+    color: var(--text-color);
+    cursor: not-allowed;
+}
+
 footer {
     display: flex;
     flex-flow: row wrap;
@@ -573,9 +579,47 @@ input[invalid] .error, .invalid > .error {
 /* Страница профиля пользователя */
 
 .profile-section {
+    display: none;
+    flex-flow: column wrap;    
+    gap: 16px;
+    padding-top: 40px;
+}
+
+.profile-section.active {
+    display: flex;
+}
+
+.auth-section {
+    display: none;
+    background-color: #fff !important;
+}
+
+.auth-section.active {
     display: flex;
     flex-flow: column wrap;    
     gap: 16px;
+}
+
+.auth-section .default-form {
+    max-width: 480px;
+    width: 100%;
+}
+
+.auth-section .default-form [type="submit"] {
+    align-self: center;
+}
+
+.register-switch-button {
+    display: inline-block;
+    background-color: transparent;
+    border: 0;
+    outline: none;
+    text-decoration: underline;
+}
+
+.register-switch-button:hover {
+    text-decoration: none;
+    cursor: pointer;
 }
 
 .user-orders {
@@ -593,6 +637,7 @@ input[invalid] .error, .invalid > .error {
     text-align: left;
     border-bottom: 1px solid #000;
     padding-bottom: 16px;
+    padding-right: 5px;
 }
 
 .user-orders table td {
@@ -611,4 +656,12 @@ input[invalid] .error, .invalid > .error {
 
 [data-fancybox]:hover {
     cursor: pointer;
+}
+
+.checkout-form__submit.hidden {
+    display: none;
+}
+
+#register-message, #login-message {
+    padding-bottom: 16px;
 }
